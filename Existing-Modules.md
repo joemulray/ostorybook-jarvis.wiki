@@ -36,3 +36,5 @@ Feel free to add to this list by opening an Issue/Pull Request.
 * Flight ordering
 * Uber, Lyft functionality
 * Google Maps functionality
+
+👍 
