@@ -30,4 +30,7 @@ Feel free to add to this list by opening an Issue/Pull Request.
 | wiki | wiki html | MediaWiki API |
 | xkcd | show a random xkcd comic | [xkcd](https://xkcd.com/json.html) |
 
-More sample queries can be found [here](https://github.com/swapagarwal/JARVIS-on-Messenger/tree/master/modules/tests).
+## Proposed Module Updates
+
+* Amazon, Ebay shopping
+* Flight ordering
