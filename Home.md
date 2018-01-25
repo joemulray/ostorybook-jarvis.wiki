@@ -7,3 +7,4 @@ Jarvis is a simple personal assistant for **Messenger** which works on terminal.
 **Jarvis for Contributers:** 
 * <a href="https://github.com/swapagarwal/JARVIS-on-Messenger/blob/master/CONTRIBUTING.md">Contributing to Jarvis</a>
 * <a href="https://github.com/joemulray/ostorybook-jarvis/wiki/Installation---Testing"> Installing/Testing</a>
+* <a hfer="https://github.com/joemulray/ostorybook-jarvis/wiki/Structure"> Structure</a>
