@@ -15,6 +15,9 @@
 ![alt text](https://github.com/joemulray/ostorybook-jarvis/blob/master/images/structure.png "Structure")
 
 
-![Higher Structure](https://github.com/joemulray/ostorybook-jarvis/commit/96294bd60b85fd81b4ff6e125c1dc2c340787529 "Higher Structure")
+### Module Structure
+
+![Higher Structure](https://github.com/joemulray/ostorybook-jarvis/blob/master/images/Module%20Diagram.jpg "Higher Structure")
+
 
 > User input feedback -> api parses information and sends request to specific module -> returns requested information
